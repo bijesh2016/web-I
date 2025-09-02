@@ -1,0 +1,43 @@
+body{
+	background-color: #4534;
+}
+form{
+	width: 60%;
+	margin-left: 18%;
+	background-color: white;
+	padding: 30px;
+}
+input[type='text']{
+	width: 100%;
+	font-size: larger;
+	padding: 5px;
+margin:0px 0px 25px 0px;
+}
+form p{
+	font-size: larger;
+	margin:0px 0px 4px; 0px
+}
+input[type='submit'],input[type='reset']{
+	display: inline-block;
+	padding: 15px 30px;
+	font-size: larger;
+	text-transform: capitalize;
+	margin-top:30px;
+}
+div{
+	background-color: white;
+	padding: 20px;
+	width: 60%;
+	margin-left: 19%;
+}
+div img{
+	height: 150px;
+	width: 150px;
+	margin-left: 40%;
+	border-radius: 50%;
+}
+div h2{
+	margin-left: 40%;
+}
+		
+	

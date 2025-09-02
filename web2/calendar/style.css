@@ -1,0 +1,50 @@
+input[type='submit']{
+	display: block;
+	padding: 10px 30px;
+	margin-top:10px;
+	font-size: 18px;
+	background-color: green;
+	color: white;
+	border-radius: 15px;
+	cursor: pointer;
+	min-width: 10px;
+}
+input[type='number']{
+	padding: 5px;
+	font-size: larger;
+	width: 100px;
+}
+h3{
+	display: inline;
+	
+}
+table{
+	   
+	    border-collapse: collapse;
+			margin-left:auto;
+			margin-right:auto;
+			
+		}
+td,th{
+	padding: 20px;
+	background-color: #e5f0fb;
+	
+}
+	
+th{
+	background-color: green;
+	color:white;
+}
+div h2{
+	text-align: center;
+	
+}
+
+td:nth-child(7n){
+	color:white;
+	background-color: #c50505;
+}
+td:nth-last-child(1){
+		color:white;
+	background-color: #c50505;
+}
