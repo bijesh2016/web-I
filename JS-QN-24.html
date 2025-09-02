@@ -1,0 +1,33 @@
+
+<html>
+<head>
+  <title>Date Calculator</title>
+</head>
+<body>
+  <h1>Date Difference Calculator</h1>
+  <form id="dateForm">
+    <label for="Date1">First Date:</label>
+    <input type="date" id="Date1" required><br>
+    <label for="Date2">Second Date:</label>
+    <input type="date" id="Date2" required><br>
+    <button type="button" onclick="calculate()">Calculate</button>
+  </form>
+  <p id="result"></p>
+
+  <script>
+    function calculate() {
+      const first = new Date(document.getElementById("Date1").value);
+      const second = new Date(document.getElementById("Date2").value);
+
+      if (isNaN(first) || isNaN(second)) {
+        document.getElementById("result").textContent = "Invalid date input.";
+        return;
+      }
+
+      const daysDifference = Math.abs(Math.floor((second - first) / (1000 * 60 * 60 * 24)));
+
+      document.getElementById("result").textContent = `The difference between the two dates is ${daysDifference} days.`;
+    }
+  </script>
+</body>
+</html>

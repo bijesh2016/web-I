@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Animation</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        #animateMe {
+            width: 100px;
+            height: 100px;
+            background-color: greenyellow;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <button id="animateButton">Animate</button>
+    <div id="animateMe"></div>
+
+    <script>
+        $(document).ready(function() {
+            $("#animateButton").click(function() {
+                $("#animateMe").animate({ left: '+=100px' }, 'slow');
+            });
+        });
+    </script>
+</body>
+</html>

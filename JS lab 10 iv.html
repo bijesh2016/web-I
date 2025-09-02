@@ -1,0 +1,31 @@
+
+<html>
+<head>
+<title>JS</title>
+</head>
+<body>
+Number: <input type="number" id="num">
+<input type="button" value="ok" onclick="Nishan()">
+<div id="N-B-res"></div>
+</body>
+</html>
+<script>
+function Nishan() {
+    var num = document.getElementById("num").value;
+    var temp = num;
+    var sum = 0;
+    var remainder;
+
+    while (temp > 0) {
+        remainder = temp % 10;
+        sum += remainder * remainder * remainder;
+        temp = parseInt(temp / 10);
+    }
+
+    if (sum == num) {
+        document.getElementById("N-B-res").innerHTML = "The number is Armstrong";
+    } else {
+        document.getElementById("N-B-res").innerHTML = "The number is not Armstrong";
+    }
+}
+</script>

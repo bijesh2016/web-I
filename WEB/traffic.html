@@ -1,0 +1,54 @@
+<html>
+<head>
+<title>traffic light</title>
+<style>
+.main{
+height:300px;
+width:100px;
+display:grid;
+}
+.red{
+background-color:red;
+animation:red 10s;
+}
+@keyframes red{
+from{
+background-color:red;
+}
+to{
+background-color:red;
+}
+}
+.yellow{
+background-color:yellow;
+animation:yellow 5s;
+}
+@keyframes yellow{
+from{
+background-color:yellow;
+}
+to{
+background-color:white;
+}
+}
+.green{
+background-color:green;
+animation: green 5s;
+}
+@keyframes green{
+from{
+background-color:green;
+}
+to{
+background-color:white;
+}
+}
+</style>
+</head>
+<body>
+<div class="main">
+<div class="red"></div>
+<div class="yellow"></div>
+<div class="green"></div>
+</div>
+</body>

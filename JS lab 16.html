@@ -1,0 +1,56 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
+"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>XHTML form</title>
+</head>
+
+<body>
+	<form>
+		Name:<input type="text" id="name_15_1" name="name" /><br />
+		Roll:<input type="text" id="roll_15_2" name="roll" /><br />
+		Email:<input type="text" id="email_15_3" name="email" /><br />
+		College:<select id="college_15_4" name="college">
+		<option value="NCC">NCC</option>
+           	<option value="SDC">SDC</option>
+           	<option value="Prime">Prime</option>
+            	<option value="KCMIT">KCMIT</option>
+            	<option value="PK">PK</option>
+        	</select><br />
+		Gender:<input type="radio" name="gender" value="m" id="male_15_5" />Male
+		<input type="radio" name="gender" value="f" id="female_15_6" />Female<br/>
+		<input type="button" value="OK" onclick="clicked()" />
+	</form>
+</body>
+
+<script>
+	function clicked(){
+	var name=document.getElementById("name_15_1").value;
+	var roll=document.getElementById("roll_15_2").value;
+	var email=document.getElementById("email_15_3").value;
+	var college=document.getElementById("college_15_4").value;
+	var gendermale=document.getElementById("male_15_5").value;
+	var genderfemale=document.getElementById("female_15_6").value;
+
+	var patternname=/^[a-zA-z\s]*$/;
+	var patternroll=/^[0-9]+$/;
+	var patternemail = /^[a-z]\w+@\w+\.\w+/i;
+
+	if(name==="" || roll==="" || email==="" || college==="" || !(gendermale || genderfemale)){
+		alert("all fields are required.");
+	}
+	else if(!name.match(patternname)){
+		alert("invalid name.");
+	}
+	else if(!roll.match(patternroll)){
+		alert("roll must be an integer.");
+	}
+	else if(!email.match(patternemail)){
+		alert("invalid emali.");
+	}
+	else{
+		alert("form is valid.");
+	}
+	}
+</script>
+</html>

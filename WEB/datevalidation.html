@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+<input type="text" id="date1">
+<input type="text" id="date2">
+<input type="button" onlick="sub()" value="Diff">
+</body>
+<script>
+	function sub(){
+		var date1=document.getElementById("date1").value;
+		var date2=document.getElementById("date2").value;
+		var datepattern=/^[0-9]\d{4}/[1-12]\d{2}/[1-30]\d{2}$/;
+		if(!date1.match(datepattern)){
+			alert("please enter a valid date");
+		}
+		else
+			alert(Date is valid);
+		var d1=new Date(date1);
+		var d2=new Date(date2);
+		var diff=d1-d2;
+		var days=diff/(1000*3600*24);
+		console.log(math.abs(days));
+	}
+
+</script>
+</html>

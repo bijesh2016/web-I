@@ -1,0 +1,12 @@
+<!--display the array in HTML browsers on table. -->
+<div id="table"></div>
+<script>
+var college=['ncc','sdc','orchid','kist', 'bmc','sdc','ncc','sdc','ncc','sdc'];
+//console.log(college.length);//for length of an array.
+var table='<table border="1" cell padding="1" cell spacing="0">'
+for(var i=0;i<college.length;i++){
+table+='<tr><td>'+college[i]+'</td></tr>';
+}
+table+='</table>';
+document.getElementById('table').innerHTML=table;
+</script>

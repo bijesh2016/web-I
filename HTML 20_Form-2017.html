@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Registration</title>
+</head>
+<body>
+  <form>
+
+    Agent Name:<input type="text" id="firstName" name="firstName" required>
+    <input type="text" id="middleName" name="middleName">
+    <input type="text" id="lastName" name="lastName"  required><br><br>
+    
+
+   Address: <input type="text" id="address"<br><br>
+    
+
+    Agent type:<input type="radio" id="individual" name="agentType" value="individual" required>
+    <label for="individual">Individual</label>
+    <input type="radio" id="organization" name="agentType" value="organization" required>
+    <label for="organization">Organization</label><br><br>
+    
+   <label for="country">Country:</label>
+    <select id="country" name="country" required>
+      <option value="">Select a country</option>
+      <option value="Nepal">Nepal</option>
+      <option value="UK">United Kingdom</option>
+      <option value="Canada">Canada</option>
+      <option value="Australia">Australia</option>
+      <option value="Germany">Germany</option>
+    </select><br><br>
+
+    Email:<input type="email" id="email" name="email" required><br><br>
+    
+    <input type="checkbox" id="declaration" name="declaration" required>
+    <label for="declaration">I hereby declare that all information provided is correct.</label><br><br>
+    
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

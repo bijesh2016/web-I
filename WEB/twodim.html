@@ -1,0 +1,15 @@
+<div id="table"></div>
+<script>
+	var number=[[1,2,3],[4,5,6]];
+var table='<table border="1" cell padding="0" cell spacing="0">'
+for(var i=0;i<number.length;i++){
+	for(var j=0;j<number[i].length;j++)
+	{
+		table+='<td>'+number[i][j]+'</td>';
+	}
+	table+='<tr>'+number[i][j]+'</tr>';
+}
+table+='</table>';
+document.getElementById('table').innerHTML=table;
+
+</script>

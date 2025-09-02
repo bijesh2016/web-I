@@ -1,0 +1,61 @@
+<html>
+<head>
+<title> form validation </title>
+</head>
+<body>
+<form action="#" method="post">
+Name:<input type="text" name="myname" id="bjs"><br>
+Roll:<input type="text" name="myroll" id="bjsroll"><br>
+Email:<input type="text" id="bjsmail"><br>
+Phone no:<input type="text" id="phn"></br>
+Gender:<input type="radio" name="gen" value="M" id="male"> Male
+<input type="radio" name="gen" value="F" id="female">Female <br>
+Hobbies:<input type="checkbox" name="r" value="r">R
+<input type="checkbox" name="p" value="p">P <br>
+<input type="button" value="Ok" onclick="clicked()">
+<input type="button" value="Cancel">
+</form>
+</body>
+<script>
+function clicked(){
+ pattern=/^[A-Za-z ]+$/;
+var rollpattern=/^[0-9]+$/;
+var phonepattern=/^[9][7-8][0-9]+$/;
+var emailpattern=/^[a-z]/w+/@/w+/./w+/i+$/;
+ var name=document.getElementById("bjs").value;
+var roll=document.getElementById("bjsroll").value;
+var phone=document.getElementById("phn").value;
+var email=document.getElementById("bjsmail").value;
+if(roll==""){
+alert("Roll should contain integer")
+}
+
+if(name==""){
+alert("Name shouldnot be empty");
+}
+else if(name.length<=4)
+{
+alert("Name should be greater than 4 digit");
+}
+else if(!name.match(pattern)){
+alert("invalid Name");
+}
+else if(!roll.match(rollpattern)){
+alert("Invalid roll no");
+}
+/*elseif(phone.length!=10){
+alert("Phone number must be of 10 numbers")
+}*/
+else if(!phone.match(phonepattern))
+{
+alert("Invalid phone Number");
+}
+else if(!email.match(emailpattern)){
+alert("email is not valid");
+}
+else{
+alert("form is valid");
+}
+}
+</script>
+</html>

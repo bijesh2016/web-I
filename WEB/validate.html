@@ -1,0 +1,63 @@
+<html>
+<head>
+	<title>Validate</title>
+</head>
+<body>
+	<form>
+	 Name:<input type="text" id="name" name="name"><br>
+	Phone:<input type="text" id="phn" name="phone"><br>
+	Email:<input type="text" id="mail" name="email"><br>
+	DOB:<input type="text" id="dob" name="date"><br><br>
+	      <input type="button"  class="btn"name="submit" value="Enter" onclick="clicked()">
+	</form>
+</body>
+<script type="text/javascript">
+	function clicked() {
+		var name=document.getElementById('name').value;
+		var pattern=/^[A-Za-z ]+$/;
+		var phone=document.getElementById('phn').value;
+	var phonepattern=/^[9][8][0-9]+$/;
+
+	var  email=document.getElementById('mail').value;
+	var emailpattern= /^[a-z]\w+@\w+\.\w+$/;
+	var dob=document.getElementById('dob').value;
+	var dobpattern= /^(0[1-9]|[1-2][0-9]|3[0-1])\/(0[1-9]|1[0-2])\/(1999|200[0-2]\d|202[0-3])$/;
+		if(name =='' ||  phone_no =='' || email =='' || dob ==''){
+
+		alert("All fields are Requird");
+	}
+
+else if(!name.match(pattern_name)){
+		alert("Enter a valid name");
+
+}
+
+
+	else if(!name.startsWith("NCC") || !name.endsWith("BIM")){
+		alert("𝙉𝙖𝙢𝙚 𝙨𝙝𝙤𝙪𝙡𝙙 𝙨𝙩𝙖𝙧𝙩 𝙬𝙞𝙩𝙝 𝘕𝘊𝘊 𝙖𝙣𝙙 𝙚𝙣𝙙 𝙬𝙞𝙩𝙝 𝘉𝘐𝘔");
+	}
+	
+	else if(name.length>15){
+		alert("𝙉𝙖𝙢𝙚 𝙢𝙪𝙨𝙩 𝙉𝙤𝙩 be more than 15 𝙘𝙝𝙖𝙧𝙖𝙘𝙩𝙚𝙧");
+
+	}
+	else if(phone_no.length!=10){
+		alert("𝒑𝒉𝒐𝒏𝒆'𝒔 𝒅𝒊𝒈𝒊𝒕 𝒔𝒉𝒐𝒖𝒍𝒅 𝒃𝒆 𝒆𝒒𝒖𝒂𝒍 𝒕𝒐 10");
+	}
+	else if(!phone_no.match(pattern_phone)){
+		alert("𝙥𝙝𝙤𝙣𝙚 𝙣𝙪𝙢𝙗𝙚𝙧 𝙨𝙝𝙤𝙪𝙡𝙙 𝙨𝙩𝙖𝙧𝙩 𝙬𝙞𝙩𝙝 98....");
+
+	}
+	else if(!email.match(pattern_email)){
+		alert("𝙉𝙤𝙩 𝙖 𝙫𝙖𝙡𝙞𝙙 𝙚𝙢𝙖𝙞𝙡");
+	}
+	else if(!dob.match(pattern_dob)){
+		alert("Invalid date of birth");
+	}
+	else
+		alert("⏳𝑶𝒏𝒄𝒆 𝒚𝒐𝒖𝒓 𝒑𝒓𝒐𝒈𝒓𝒂𝒎 𝒘𝒐𝒓𝒌𝒔, 𝒅𝒐𝒏'𝒕 𝒕𝒐𝒖𝒄𝒉 𝒊𝒕 𝒂𝒈𝒂𝒊𝒏");
+	
+	}
+
+</script>
+</html>

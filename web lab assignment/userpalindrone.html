@@ -1,0 +1,28 @@
+<html>
+<head>
+<title>palindrone</title>
+</head>
+<body>
+<form>
+Number:<input type="text" id="kk">
+<input type="button" onclick="validate()" value="check">
+</form>
+</body>
+</html>
+<script>
+function validate(){
+var num=document.getElementById("kk").value;
+var rem=0;
+var final=0;
+var temp=0;
+temp=num;
+while(num>0)
+{
+rem=num%10;
+num=parseInt(num/10);
+final=final*10+rem;
+}
+if(final==temp){
+alert("This is palindrone number");}
+else{alert("This not palindrone number");}}
+</script>

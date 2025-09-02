@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hide and Show Paragraphs</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <button id="toggleButton">Hide | Show</button>
+    <p id="p1">This is paragraph 1.</p>
+    <p id="p2">This is paragraph 2.</p>
+
+    <script>
+        $(document).ready(function() {
+            $("#toggleButton").click(function() {
+                $("#p1").toggle();
+                $("#p2").css("color", "green");
+            });
+        });
+    </script>
+</body>
+</html>

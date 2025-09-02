@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+  }
+  #calculator {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: aqua;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    font-size: 18px;
+    border: none;
+    background-color: #f5f5f5;
+    text-align: right;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+  }
+  input[type="button"], button {
+    width: auto;
+    padding: 10px;
+    font-size: 16px;
+    margin: 5px 2px;
+    border: 1px solid #cccccc;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    transition: background-color 0.2s ease-in-out;
+    border-radius: 5px;
+  }
+  input[type="button"]:hover, button:hover {
+    background-color: #ebebeb;
+  }
+  td[colspan="2"] {
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="calculator">
+  <input type="text" id="res" readonly="readonly" name="">
+  <table border="0" cellspacing="0" cellpadding="10">
+    <tr>
+      <td><input type="button" value="7" onclick="display('7')"></td>
+      <td><input type="button" value="8" onclick="display('8')"></td>
+      <td><input type="button" value="9" onclick="display('9')"></td>
+      <td><button type="button" onclick="calculateSqrt()">√</button></td>
+      <td><input type="button" value="AC" onclick="clr()"></td>
+    </tr>
+    <tr>
+      <td><input type="button" value="4" onclick="display('4')"></td>
+      <td><input type="button" value="5" onclick="display('5')"></td>
+      <td><input type="button" value="6" onclick="display('6')"></td>
+      <td><input type="button" value="-" onclick="display('-')"></td>
+      <td><input type="button" value="+" onclick="display('+')"></td>
+    </tr>
+    <tr>
+      <td><input type="button" value="1" onclick="display('1')"></td>
+      <td><input type="button" value="2" onclick="display('2')"></td>
+      <td><input type="button" value="3" onclick="display('3')"></td>
+      <td><input type="button" value="*" onclick="display('*')"></td>
+      <td><input type="button" value="/" onclick="display('/')"></td>
+    </tr>
+    <tr>
+      <td><input type="button" value="." onclick="display('.')"></td>
+      <td><input type="button" value="0" onclick="display('0')"></td>
+      <td><button type="button" onclick="square()">x<sup>2</sup></button></td>
+      <td><button type="button" onclick="cube()">x<sup>3</sup></button></td>
+      <td><input type="button" value="=" onclick="solve()"></td>
+    </tr>
+  </table>
+</div>
+<script>
+  function display(val){
+       document.getElementById('res').value += val;
+  }
+  function clr(){
+          document.getElementById('res').value = "";
+  }
+  function solve(){
+    var data = document.getElementById('res').value;
+    var res = eval(data);
+    document.getElementById('res').value = res;
+  }
+  function square(){
+    var data = document.getElementById('res').value;
+    var res = Math.pow(data, 2);
+    document.getElementById('res').value = res;
+  }
+  function cube(){
+    var data = document.getElementById('res').value;
+    var res = Math.pow(data, 3);
+    document.getElementById('res').value = res;
+  }
+  function calculateSqrt() {
+    var data = document.getElementById('res').value;
+    var res = Math.sqrt(data);
+    document.getElementById('res').value = res;
+  }
+</script>
+</body>
+</html>

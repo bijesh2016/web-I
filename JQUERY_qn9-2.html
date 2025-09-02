@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple JSON Object with jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="output"></div>
+
+    <script>
+        $(document).ready(function() {
+            var student = {
+                name: "Bijesh",
+                age: 22,
+                major: "Computer"
+            };
+
+            var output = $("#output");
+            output.html("Name: " + student.name + "<br>Age: " + student.age + "<br>Major: " + student.major);
+        });
+    </script>
+</body>
+</html>

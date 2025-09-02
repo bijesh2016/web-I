@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multidimensional Array Table</title>
+<style>
+  table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 20px auto;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+</style>
+</head>
+<body>
+<h1>Multidimensional Array Table</h1>
+<table>
+  <thead>
+    <tr>
+      <th>Row</th>
+      <th>Column 1</th>
+      <th>Column 2</th>
+      <th>Column 3</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody">
+    <!-- JavaScript will populate this section -->
+  </tbody>
+</table>
+
+<script>
+const multiArray = [
+  [10, 20, 30],
+  [40, 50, 60],
+  [70, 80, 90]
+];
+
+const tableBody = document.getElementById('tableBody');
+
+for (let i = 0; i < multiArray.length; i++) {
+  const row = document.createElement('tr');
+  const rowData = multiArray[i];
+
+  const rowHeader = document.createElement('th');
+  rowHeader.textContent = `Row ${i + 1}`;
+  row.appendChild(rowHeader);
+
+  for (let j = 0; j < rowData.length; j++) {
+    const cell = document.createElement('td');
+    cell.textContent = rowData[j];
+    row.appendChild(cell);
+  }
+
+  tableBody.appendChild(row);
+}
+</script>
+</body>
+</html>

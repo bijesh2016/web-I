@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JS</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+Number: <input type="number" id="num">
+<input type="button" value="ok" id="checkButton">
+<div id="N-B-res"></div>
+
+<script>
+$(document).ready(function() {
+    $("#checkButton").click(function() {
+        var num = $("#num").val();
+        var temp = num;
+        var sum = 0;
+        var remainder;
+
+        while (temp > 0) {
+            remainder = temp % 10;
+            sum += remainder * remainder * remainder;
+            temp = parseInt(temp / 10);
+        }
+
+        if (sum == num) {
+            $("#N-B-res").html("The number is Armstrong");
+        } else {
+            $("#N-B-res").html("The number is not Armstrong");
+        }
+    });
+});
+</script>
+
+</body>
+</html>

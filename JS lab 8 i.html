@@ -1,0 +1,19 @@
+<html>
+<head>
+ <title>JS</title>
+</head>
+<body>
+</body>
+</html>
+<script>
+ var num=121,temp,sum=0,remainder;
+ temp=num;
+ while(temp>0){
+ remainder = temp%10;
+ sum = sum + remainder*remainder*remainder;
+ temp =parseInt(temp/10);}
+ if(sum == num){
+ document.write(num +' is a armstrong number');}
+ else{
+ document.write(num + ' is not an armstrong number');}
+</script>

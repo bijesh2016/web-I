@@ -1,0 +1,32 @@
+
+<html>
+<head>
+<title>perfectnumber</title>
+</head>
+<body>
+Number:<input type="number" id="num">
+<input type="button" value="ok" onclick="Nishan()">
+</form>
+<span id="N-B-res"></span>
+<script> 
+function Nishan(){
+var num=document.getElementById("num").value;
+var temp=num;
+var sum=0;
+for(var i=1;i<num;i++)
+{
+if(num%i==0){
+sum=sum+i;
+}
+}
+if(temp==sum){
+document.getElementById("N-B-res").innerHTML="the number is perfect";
+}
+else
+{
+document.getElementById("N-B-res").innerHTML="the number is not perfect";
+}
+}
+</script>
+</body>
+</html

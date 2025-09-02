@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Twin Prime Checker</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>Twin Prime Checker</h2>
+
+<input type="number" id="num1" placeholder="Enter first number">
+<input type="number" id="num2" placeholder="Enter second number">
+<button id="checkButton">Check</button>
+<p id="result"></p>
+
+<script>
+function isPrime(num) {
+  if (num <= 1) return false;
+  if (num <= 3) return true;
+
+  if (num % 2 === 0 || num % 3 === 0) return false;
+
+  for (let i = 5; i * i <= num; i += 6) {
+    if (num % i === 0 || num % (i + 2) === 0) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+function areTwinPrimes(num1, num2) {
+  if (Math.abs(num1 - num2) !== 2) {
+    return false;
+  }
+
+  return isPrime(num1) && isPrime(num2);
+}
+
+$(document).ready(function() {
+    $("#checkButton").click(function() {
+        const num1 = parseInt($("#num1").val());
+        const num2 = parseInt($("#num2").val());
+        const resultElement = $("#result");
+
+        if (areTwinPrimes(num1, num2)) {
+            resultElement.text(`${num1} and ${num2} are twin primes.`);
+        } else {
+            resultElement.text(`${num1} and ${num2} are not twin primes.`);
+        }
+    });
+});
+</script>
+
+</body>
+</html>

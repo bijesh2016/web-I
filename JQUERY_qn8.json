@@ -1,0 +1,13 @@
+{
+    "name": "Bijesh Raj Sharma",
+    "age": 21,
+    "major": "Computer Science",
+    "studentID": "BJS19",
+    "courses": ["Introduction to Programming", "Database Management", "Web Development"],
+    "address": {
+        "street": "Changunarayan-7",
+        "city": "Bhaktapur",
+        "state": "Bagmati",
+        "zipcode": "44600"
+    }
+}

@@ -1,0 +1,100 @@
+<html>
+<head>
+<title> </title>
+<style>
+.side{
+position:fixed;
+background-color:gray;
+width:200px;
+height:100vh;
+}
+.side a{
+text-decoration:none;
+}
+.side ul li{
+list-style:none;
+padding:20px;
+}
+
+a:hover{
+color:green;
+}
+.main{
+margin-left:200px;
+padding:10px;
+}
+
+.form{
+max-width:75%;
+margin:0 auto;
+padding:10px;
+}
+.form-group{
+margin-buttom:20px;
+}
+.form-group label{
+display:block;
+margin-buttom:7px;
+font-weight:bold;
+}
+.form-group input,textarea{
+width:100%;
+background-color:orange;
+font-size:24px;
+padding:12px;
+border-color:red;
+border-radius:5px;
+}
+.btn{
+background-color:black;
+color:white;
+}
+.btn:hover
+{
+	background-color: red;
+}
+#name:valid{
+border-color:green;
+}
+</style>
+</head>
+<body>
+<div class="side">
+<ul>
+<a href="side.html"><li> Admin</li></a>
+<a href=""><li> Dashboard</li></a>
+<a href="product.html"><li> Product</li></a>
+<a href="order.html"><li> Order </li></a>
+<a href=""><li> Report</li></a>
+<a href=""><li> Settings </li></a>
+</ul>
+</div>
+<div class="main">
+<div class="form-content">
+<div class="form">
+<form autocomplete="off">
+	<fieldset>
+		<legend> Registration </legend>
+<div class="form-group">
+<label>Product Name </label>
+<input type="text" name="name" required pattern="[A-Za-z ]{4,}">
+</div>
+<div class="form-group">
+<label> Category </label>
+<input type="text" name="catagory" required="required">
+</div>
+<div class="form-group">
+<label> order </label>
+<input type="number" name="catagory" required="required">
+</div>
+<div class="form-group" required="required">
+<label> Message </label>
+<textarea id="msz"> </textarea>
+</div>
+<button type="submit" class="btn"> Submit </button>
+</fieldset>
+</div>
+</div>
+</form>
+</body>
+</html>

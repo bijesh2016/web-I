@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Interest Calculator</title>
+</head>
+<body>
+<h1>Simple Interest Calculator</h1>
+<form id="siForm">
+  <label for="principal">Principal Amount:</label>
+  <input type="number" id="principal" required>
+  <br>
+  <label for="rate">Rate of Interest (%):</label>
+  <input type="number" id="rate" required>
+  <br>
+  <label for="time">Time (years):</label>
+  <input type="number" id="time" required>
+  <br>
+  <button type="button" onclick="calculateSI()">Calculate SI</button>
+</form>
+<p id="result"></p>
+
+<script>
+function calculateSI() {
+  // Get user inputs
+  const principal = parseFloat(document.getElementById('principal').value);
+  const rate = parseFloat(document.getElementById('rate').value);
+  const time = parseFloat(document.getElementById('time').value);
+
+  // Validate inputs
+  if (isNaN(principal) || isNaN(rate) || isNaN(time)) {
+    document.getElementById('result').textContent = "Please enter valid numbers for all fields.";
+    return;
+  }
+
+  // Calculate Simple Interest
+  const simpleInterest = (principal * rate * time) / 100;
+
+  // Display the result
+  document.getElementById('result').textContent = `Simple Interest: ${simpleInterest.toFixed(2)}`;
+}
+</script>
+</body>
+</html>

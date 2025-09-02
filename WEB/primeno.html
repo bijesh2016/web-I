@@ -1,0 +1,38 @@
+<html>
+<head>
+<title> prime </title>
+</head>
+<body>
+<form>
+<label>number</label>
+<input type="number" name="" id="bjs">
+<input type="button" name="" value="OK" onclick="bijesh()">
+</form>
+<span id="numbr">
+<form>
+<label>number</label>
+<input type="number" name="" id="bjes">
+<input type="button" name="" value="OK" onclick="bijesh()">
+</form>
+<span id="nmbr"></span>
+</body>
+<script>
+function bijesh(){
+prime='';
+var n1=10;
+var n2=50;
+for(var i=10;i<=50;i++)
+{
+var count=0;
+for(var j=1;j<=i;j++)
+{
+if(i%j==0){
+count++;
+}	
+}
+if(count==2){
+prime+=i+ '';
+}
+document.getDocumentById('bjs').innerHTMl=prime;
+}
+ </script>

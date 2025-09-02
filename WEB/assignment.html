@@ -1,0 +1,48 @@
+<html>
+<head>
+<title> form validation </title>
+</head>
+<body>
+<form>
+Name:<input type="text" name="myname" id="bjs"><br>
+Phone no:<input type="text" id="phn"></br>
+Email:<input type="text" id="mail"><br>
+Date of Birth: <input type="text" id="dob">
+<input type="button" value="Ok" onclick="clicked()">
+</form>
+</body>
+<script>
+function clicked(){
+ pattern=/^[A-Za-z ]+$/;
+ var emailpattern=/^[a-z]/w+/@/w+/./w+/i+$/;
+var phonepattern=/^[9][8][0-9]+$/;
+var name=document.getElementById("bjs").value;
+var phone=document.getElementById("phn").value;
+var email=document.getElementById("mail").value;
+var date=document.getElementById("dob").value;
+if(name=="" && phone=="" && email=="" && date==""){
+alert("All fields are requird");
+}
+else if(name.length<=4)
+{
+alert("Name should be greater than 4 digit");
+}
+else if(!name.match(pattern)){
+alert("invalid Name");
+}
+/*elseif(phone.length!=10){
+alert("Phone number must be of 10 numbers")
+}*/
+else if(!phone.match(phonepattern))
+{
+alert("Invalid phone Number");
+}
+else if(!email.match(emailpattern)){
+alert("email is not valid");
+}
+else{
+alert("form is valid");
+}
+}
+</script>
+</html>

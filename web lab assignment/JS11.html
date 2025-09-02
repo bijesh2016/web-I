@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<form>
+		number:<input type="text" id="rev">
+		<input type="button" value="OK" onclick="reverse()">
+	</form>
+
+</body>
+<script>
+function reverse(str){
+	var string=document.getElementById('rev').value;
+   for (let i = str.length - 1; i >= 0; i--) {
+      newStr += str[i];
+   }
+   return newStr;
+}
+
+
+	</script>
+</html>

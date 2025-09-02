@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Combinators Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .highlight {
+            background-color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li class="highlight">Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <div>
+        <p>Paragraph 1</p>
+        <p class="highlight">Paragraph 2</p>
+        <p>Paragraph 3</p>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("ul li").css("color", "blue");
+            $(".highlight").css("font-weight", "bold");
+            $("div p").css("font-style", "italic");
+            $("ul > li").css("text-decoration", "underline");
+            $("div p + p").css("color", "green");
+        });
+    </script>
+</body>
+</html>

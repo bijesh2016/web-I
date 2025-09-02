@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Twin Prime Checker</title>
+</head>
+<body>
+
+<h2>Twin Prime Checker</h2>
+
+<input type="number" id="num1" placeholder="Enter first number">
+<input type="number" id="num2" placeholder="Enter second number">
+<button onclick="Nishan()">Check</button>
+<p id="result"></p>
+
+<script>
+function isPrime(num) {
+  if (num <= 1) return false;
+  if (num <= 3) return true;
+
+  if (num % 2 === 0 || num % 3 === 0) return false;
+
+  for (let i = 5; i * i <= num; i += 6) {
+    if (num % i === 0 || num % (i + 2) === 0) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+function areTwinPrimes(num1, num2) {
+  if (Math.abs(num1 - num2) !== 2) {
+    return false;
+  }
+
+  return isPrime(num1) && isPrime(num2);
+}
+
+function Nishan() {
+  const num1 = parseInt(document.getElementById("num1").value);
+  const num2 = parseInt(document.getElementById("num2").value);
+  const resultElement = document.getElementById("result");
+
+  if (areTwinPrimes(num1, num2)) {
+    resultElement.textContent = `${num1} and ${num2} are twin primes.`;
+  } else {
+    resultElement.textContent = `${num1} and ${num2} are not twin primes.`;
+  }
+}
+</script>
+
+</body>
+</html>

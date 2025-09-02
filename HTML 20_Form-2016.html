@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visa Request Form</title>
+</head>
+<body>
+  <form><fieldset>
+    Trim Number:<input type="text" id="trimNumber" name="trimNumber"><br><br>
+    
+    Form Prepared By:<input type="text" id="preparedBy" name="preparedBy"><br><br><hr>
+    
+    Dept/Division:<input type="text" id="deptDivision" name="deptDivision"><br><br>
+    
+Email:<input type="email" id="email" name="email"><br><br><hr>
+    
+    Visa Required:<input type="radio" id="yes" name="visaRequired" value="yes">
+    <label for="yes">Yes</label>
+    <input type="radio" id="no" name="visaRequired" value="no">
+    <label for="no">No</label><br><br>
+    
+    Visitor Visa Type :<select id="visitorVisaType" name="visitorVisaType"><hr>
+      <option value="tourist">Tourist</option>
+      <option value="business">Business</option>
+      <option value="student">Student</option>
+      <option value="work">Work</option>
+      <option value="other">Other</option>
+    </select><br><br>
+    
+    <input type="checkbox" id="sendMail" name="sendMail">
+    <label for="sendMail">Send Mail</label><br><br>
+    
+    <input type="submit" value="Send">
+    <input type="reset" value="Clear">
+  </fieldset></form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<html>
+<head>
+<title>Palindrone number</title>
+</head>
+<body>
+</body>
+</html>
+<script>
+var n=151;
+var rem=0;
+var final=0;
+var temp=0;
+temp=n;
+while(n>0)
+{
+rem=n%10;
+n=parseInt(n/10);
+final=final*10+rem;
+}
+if(final==temp)
+{
+document.write("This is Palindrone number");
+}
+else
+{document.write("This is not Palindrone number");
+}
+</script>

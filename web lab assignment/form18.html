@@ -1,0 +1,60 @@
+<html>
+<head>
+<title>NCC</title>
+</head>
+<body>
+<form>
+Username:<input type="text" value="NCC" id="name1">
+<input type="text" id="name2">
+<input type="text" value="BIM" id="name3"><br>
+Email:<input type="email" id="email"><br>
+Country:<select name="country" id="country">
+<option value=" ">please select</option>
+<option value="nepal">Nepal</option>
+<option value="india">India</option>
+</select><br>
+Gender:<input type="radio" name="gender" value="male" id="male">male
+<input type="radio" name="gender" value="female" id="female" id="female">female<br>
+preference:<input type="checkbox" name="preference" value="bim" id="bim">BIM<input type="checkbox" name="preference" value="bba" id="bba">BBA
+<input type="checkbox" name="preference" value="bbm" id="bbm">BBM<br>
+<input type="button" value="ok" onclick="validate()">
+<input type="button" value="clear" onclick="validate()">
+</form>
+</body>
+</html>
+<script>
+function validate(){
+var name1=document.getElementById("name1").value;
+var name2=document.getElementById("name2").value;
+var name3=document.getElementById("name3").value;
+var email=document.getElementById("email").value;
+var country=document.getElementById("country").value;
+var m=document.getElementById("male").checked;
+var f=document.getElementById("female").checked;
+var bim=document.getElementById("bim").checked;
+var bba=document.getElementById("bba").checked;
+var bbm=document.getElementById("bbm").checked;
+var epattern=/^[a-z]\w+\@\w+\.\w+/i;
+var pattern2=/^[a-zA-Z 0-9]+$/;
+var pattern1=/^[N][C][C]+$/;
+var pattern3=/^[B][I][M]+$/;
+if(!(name1||name2||name3||email)){
+alert("all fields are required");}
+else if(!email.match(epattern)){
+alert("invalid email");}
+else if(!name2.match(pattern1)){
+alert("Invalid name");}
+else if(!name1.match(pattern1)){
+alert("name1 not match");}
+else if(!name3.match(pattern3)){
+alert("name3 not select");}
+else if(country==" ")
+{
+alert("country must be select");}
+else if(!m||f)){
+alert("gender is required");}
+else if(!(bim||bba||bbm)){
+alert("preference is required");}
+else{alert("sucess");
+}}
+</script> 

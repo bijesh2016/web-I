@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<bookshop>
+<book name="A">
+<type> Fiction </type>
+<author>
+<name> ram </name>
+<address> Bhaktapur</address>
+</author>
+<publisher name="hari" address="kathamandu">
+<phone> 980000000 </phone>
+<email> b12@gmail.com </email>
+</publisher>
+</book>
+</bookshop>
+
+
+
+

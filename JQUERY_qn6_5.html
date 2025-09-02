@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JS</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+Number: <input type="number" id="num">
+<input type="button" value="ok" id="checkButton">
+<div id="N-B-res"></div>
+
+<script>
+$(document).ready(function() {
+    $("#checkButton").click(function() {
+        var num = parseInt($("#num").val());
+        var temp = num;
+        var rev = 0; 
+
+        while (temp > 0) {
+            var remainder = temp % 10;
+            rev = rev * 10 + remainder;
+            temp = parseInt(temp / 10);
+        }
+
+        if (rev === num) {
+            $("#N-B-res").html("The number is Palindrome");
+        } else {
+            $("#N-B-res").html("The number is not palindrome");
+        }
+    });
+});
+</script>
+
+</body>
+</html>

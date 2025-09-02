@@ -1,0 +1,43 @@
+<html>
+<body>
+<title>17</title>
+</head>
+<body>
+<form action="#" method="post">
+username:<input type="text" id="kk"><br>
+phone:<input type="text" id="kk1"><br>
+password:<input type="text" id="kk2"><br>
+<input type="button" onclick="validate()" value="submit">
+</form>
+</body>
+</html>
+<script>
+function validate(){
+var n=document.getElementById("kk").value;
+var ph=document.getElementById("kk1").value;
+var pw=document.getElementById("kk2").value;
+var cm=document.getElementById("confrom").value;
+var npattern=/^[a-z A-Z 0-9]+$/;
+var phpattern=/^[9][7-8][0-9]+$/;
+var pwpattern=/^[a-zA-Z0-9]+$/;
+if(kk==" "&&kk2==" "conform=" "&&kk1==" "){
+alert("All field are required");}
+else if(!(n.match(npattern))){
+alert("Username is not matched");}
+else if((n=="test")||(n=="abc")||(n=="xyz"){
+alert("username still not matched");}
+else if(n.length>8){
+alert("length of username not matched");}
+else if(!(ph.match(phpattern))){
+alert("password not matched");}
+else if(pw.length<8){
+alert("password length not matched");}
+else if(pw=="abc")||(pw=="text")||(pw=="hello")||(pw==123)||(pw==n)){
+alert("password still not matched");}
+else if(pw!=(pw)){
+alert("conform password not matched");
+}
+else{
+alert("valid");
+}}
+</script>

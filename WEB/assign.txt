@@ -1,0 +1,10 @@
+7th shrawan 2080, Sunday
+WAP to create a HTML form that contain a text field for name,phone,email,dob validate using client side scripiting :
+1. All fields are required.
+2. Name must start with 'NCC' and ends with 'BIM' and contains only character only having length less than 15 characters.
+3. phone must starts with 98 and exactly 10 digits long.
+4. email must be valid.
+5. DOB:year must be between 1999 and 2023 month betn : if year upto 2022 (1-12), year is 2023( 1-7)
+day:1-31
+2023 month 7 day : 23>X
+	

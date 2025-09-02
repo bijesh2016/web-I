@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date List and Table</title>
+</head>
+<body>
+<h1>Date List and Table</h1>
+
+<h2>Ordered List</h2>
+<ol id="dateList"></ol>
+
+<h2>Table</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Month</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<script>
+const dateArray = [
+  '2023-08-15',
+  '2023-08-20',
+  '2023-08-25',
+  '2023-08-30',
+  '2023-09-05',
+  '2023-09-10'
+];
+
+const dateList = document.getElementById('dateList');
+const tableBody = document.getElementById('tableBody');
+
+dateArray.forEach(dateStr => {
+  const dateObj = new Date(dateStr);
+  const listItem = document.createElement('li');
+  listItem.textContent = dateObj.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  dateList.appendChild(listItem);
+
+  const row = document.createElement('tr');
+  const yearCell = document.createElement('td');
+  const monthCell = document.createElement('td');
+  const dateCell = document.createElement('td');
+  
+  yearCell.textContent = dateObj.getFullYear();
+  monthCell.textContent = dateObj.toLocaleString('default', { month: 'long' });
+  dateCell.textContent = dateObj.getDate();
+  
+  row.appendChild(yearCell);
+  row.appendChild(monthCell);
+  row.appendChild(dateCell);
+  
+  tableBody.appendChild(row);
+});
+</script>
+</body>
+</html>

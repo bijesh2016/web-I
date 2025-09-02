@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="hi" onsubmit="formv()" method="post">
+        usernane<input type="text" name="uname" id="u1">
+        <input type="submit" value="submit">
+
+    </form>
+    <script>
+        var a=document.getElementById("u1").value;
+        var patt=/^NCC[a-zA-Z0-9]*BIM$/;
+        function formv(){
+        if(a.match(patt)){
+        return true;
+
+        }
+        else{
+            alert("sorry");
+        }
+    }
+    </script>
+    
+</body>
+</html>

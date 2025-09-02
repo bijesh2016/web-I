@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>JS</title>
+</head>
+<body>
+Number: <input type="number" id="num">
+<input type="button" value="ok" onclick="Nishan()">
+<div id="N-B-res"></div>
+</body>
+</html>
+<script>
+function Nishan() {
+    var num = parseInt(document.getElementById("num").value); 
+    var temp = num;
+    var rev = 0; 
+
+    while (temp > 0) {
+        var remainder = temp % 10;
+        rev = rev * 10 + remainder;
+        temp = parseInt(temp / 10);
+    }
+
+    if (rev === num) {
+        document.getElementById("N-B-res").innerHTML = "The number is Palindrome";
+    } else {
+        document.getElementById("N-B-res").innerHTML = "The number is not palindrome";
+    }
+}
+</script>

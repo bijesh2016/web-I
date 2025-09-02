@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Events Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <input type="text" id="textInput" placeholder="Type here">
+    <p id="output_state"></p>
+    <p id="output"></p>
+    <button id="changeTextButton">Change Text</button>
+    <div id="hoverDiv">Hover over me</div>
+
+    <script>
+        $(document).ready(function() {
+            $("#textInput").keyup(function() {
+                var typedText = $(this).val();
+                $("#output_state").text("Keyup");
+                $("#output").text(typedText);
+            });
+
+            $("#textInput").keydown(function() {
+                var typedText = $(this).val();
+               $("#output_state").text("Keydown");
+                $("#output").text(typedText);
+            });
+
+            $("#textInput").change(function() {
+                var typedText = $(this).val();
+                $("#output_state").text("Keyup");
+                $("#output").text(typedText);
+            });
+
+            $("#hoverDiv").mouseout(function() {
+                $(this).text("Hover over me");
+            });
+
+            $("#hoverDiv").mouseenter(function() {
+                $(this).text("Mouse entered!");
+            });
+
+            $("#changeTextButton").click(function() {
+                $("#output").text("Button clicked!");
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>form</title>
+</head>
+
+<body>
+<form method="post">
+Username:<input type="text" name="name" id="username_15_1"><br>
+Email:<input type="text" name="emailadd" id="email_15_2"><br>
+Country:
+<select id="countryselect_15_3">
+	<option value="nepal">Nepal</option>
+	<option value="usa">United States</option>
+	<option value="canada">Canada</option>
+	<option value="uk">United Kingdom</option>
+	<option value="china">China</option>
+ 
+</select><br>
+Gender:<input type="radio" name="gender" value="m" id="male_15_4">Male
+<input type="radio" name="gender" value="f" id="female_15_5">Female<br>
+
+Preference:<input type="checkbox" name="BIM" value="g" id="BIM_15_6">BIM
+<input type="checkbox" name="BBA" value="t" id="BBA_15_7">BBA
+<input type="checkbox" name="BBM" value="s" id="BBM_15_8">BBM<br>
+<input type="button" value="OK" onclick="clicked()">
+<input type="button" value="Clear">
+</form>
+</body>
+
+<script>
+function clicked() {
+  var name = document.getElementById("username_15_1").value;
+  var email = document.getElementById("email_15_2").value;
+  var select=document.getElementById("countryselect_15_3").value;
+  var genderMale = document.getElementById("male_15_4").checked;
+  var genderFemale = document.getElementById("female_15_5").checked;
+  var preferenceBIM = document.getElementById("BIM_15_6").checked;
+  var preferenceBBA = document.getElementById("BBA_15_7").checked;
+  var preferenceBBM = document.getElementById("BBM_15_8").checked;
+
+  var patternname =/^NCC[A-za-z0-9]+BIM$/;
+  var patternemail = /^[a-z]\w+@\w+\.\w+/i;
+
+  	 if (name === "" || email === "" || select==="" || !(genderMale || genderFemale) || !(preferenceBIM || preferenceBBA || preferenceBBM)) {
+    alert("All fields are required");
+  } else if (!name.match(patternname)) {
+    alert("Invalid Name");
+  } else if (!email.match(patternemail)) {
+    alert("Email is invalid");
+  } else {
+    alert("Form is valid");
+  }
+}
+
+</script>
+</html>

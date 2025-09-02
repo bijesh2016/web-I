@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>form validation</title>
+</head>
+
+<body>
+<form method="post">
+Name:<input type="text" name ="myname" id="name"><br>
+Phone:<input type="text" name="Phone" id="phone"><br>
+Password:<input type="password" name="login" id="password"><br>
+Confirm Password:<input type="password" name="confirm" id="confirm"><br>
+<input type="button" value="OK" onclick="clicked()">
+<input type="button" value="Cancel">
+</form>
+</body>
+
+<script>
+    function clicked() {
+        var name = document.getElementById("name").value;
+        var password = document.getElementById("password").value;
+        var phone = document.getElementById("phone").value;
+	var confirm=document.getElementById("confirm").value;
+        var patternname = /^[A-Za-z0-9]+$/;
+        var patternphone = /^[9][7-8][0-9]+$/;
+	var patternpassword=/^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[!@#$%^&*()_+{}\[\]:;<>,.?~\\/\-="'])/;
+
+	if(name==="" || password==="" || phone===""){
+		alert("All fields are required.");
+	}
+	else if(name.length>=8){
+		alert("Name should be less than eigth character.");
+	}
+	else if(!name.match(patternname)){
+		alert("Name must contain both alphabet and numbers.");
+	}
+	else if(!password.match(patternpassword)){
+		alert("password must have atleast one number, upper characeter, lower character and one special character.");
+	}
+	else if (password.length<=8){
+		alert("password must be greater than 8 charaters.");
+	}
+	else if(!confirm.match(password)){
+		alert("confirmation password must match with the 1st password.");
+	}
+	else if(!phone.match(patternphone)){
+		alert("phone is invalid");
+	}
+
+	else if(phone.length!=10){
+		alert("phone is invalid");
+	}
+	else{
+		alert("form is valid");
+	}
+}
+</script>
+</html>

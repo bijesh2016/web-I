@@ -1,0 +1,52 @@
+<html>
+<head>
+<title>  </title>
+<style> 
+.form{
+max-width:75%;
+margin:0 auto;
+padding:10px;
+}
+.form-group{
+margin-buttom:20px;
+}
+.form-group label{
+display:block;
+margin-buttom:7px;
+font-weight:bold;
+}
+.font-group input,textarea{
+width:100%;
+background-color:orange;
+font-size:24px;
+padding:12px;
+border-color:red;
+border-radius:5px;
+}
+.btn{
+border-radius: 14px;
+background-color:green;
+}
+#name:valid{
+border-color:yellow;
+</style>
+</head>
+<body>
+<div class="form">
+<form autocomplete="off">
+<div class="form-group">
+<label> Name </label>
+<input type="text" id="name" name="name" required="required">
+</div>
+<div class="form-group">
+<label> Email </label>
+<input type="email" id="email" name="email" required="required">
+</div>
+<div class="form-group">
+<label> Message </label>
+<textarea id="msz"> </textarea>
+</div>
+<button type="submit" class="btn"> Submit </button>
+</div>
+</body>
+</html>

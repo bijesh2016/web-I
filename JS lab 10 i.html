@@ -1,0 +1,29 @@
+
+<html>
+<head>
+<title>JS</title>
+</head>
+<body>
+Number: <input type="number" id="num">
+<input type="button" value="ok" onclick="Nishan()">
+<div id="N-B-res"></div>
+</body>
+</html>
+<script>
+function Nishan() {
+    var num = document.getElementById("num").value;
+    var count = 0;
+
+    for (var i = 1; i <= num; i++) {
+        if (num % i == 0) {
+            count++;
+        }
+    }
+
+    if (count == 2) {
+        document.getElementById("N-B-res").innerHTML = "The number is prime";
+    } else {
+        document.getElementById("N-B-res").innerHTML = "The number is not prime";
+    }
+}
+</script>

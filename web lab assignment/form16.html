@@ -1,0 +1,46 @@
+<html>
+<head>
+<title>16</title>
+</head>
+<body>
+Name:<input type="text" id="name"><br>
+Roll no.:<input type="text" id="num"><br>
+Email:<input type="email" id="email"><br>
+College:<select name="college" id="college">
+<option value=" ">please select</option>
+<option value="ncc">NCC</option>
+<option value="sdc">SDC</option>
+<option value="kcmit">KCMIT</option>
+<option value="prime">PRIME</option>
+</select><br>
+Gender:<input type="radio" name="gender" value="male" id="male">
+male<input type="radio" name="gender" value="female" id="female">female<br>
+<input type="submit" value="ok" onclick="validate()">
+</body>
+<script>
+function validate(){
+var name=document.getElementById("name").value;
+var roll=document.getElementById("num").value;
+var email=document.getElementById("email").value;
+var college=document.getElementById("college").value;
+var m=document.getElementById("male").checked;
+var f=document.getElementById("female").checked;
+var pattern=/^[a-z A-Z]+$/;
+var npattern=/^[0-9]+$/;
+var epattern=/^[a-z]\+\@\w+\.\w+\i;
+if(!(name||roll||college||email))
+{alert("all fields are required");}
+else if(!name.match(pattern))
+{alert("Invalid name");}
+else if(!roll.match(npattern)){
+alert("Invalid number");}
+else if(!email.match(epattern)){
+alert("invalid email");}
+else if(college==""){
+alert("college must be selected");}
+else if(!(m||f)){
+alert("Gender is required");}
+else{
+alert("success");}}
+</script>
+</html>

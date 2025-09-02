@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>twinprime</title>
+</head>
+<body>
+<form>
+Number:<input type="text" id="kk">
+Number:<input type="text" id="kkz">
+<input type="button" onclick="validate()" value="check">
+</form>
+</body>
+</html>
+<script>
+function validate(){
+var n=document.getElementById("kk").value;
+var n2=document.getElementById("kkz").value;
+var diff=Math.abs(n-n2);
+if(diff==2){
+alert("The two number are twin prime number");}
+else{alert("The two number are not twin prime number");}}
+</script>

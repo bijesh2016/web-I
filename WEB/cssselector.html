@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>css selector combinator </title>
+<style>
+.first .x{
+color:blue;
+}
+.second>.y{
+color:green;
+}
+.a::first-letter{
+color:brown;
+font-size:32px;
+}
+.b::before{
+content:'1';
+}
+p{
+display:inline;
+}
+</style>
+</head>
+<body>
+<div class="first">
+<p class="x"> bjs  </p>
+<p class="a"> bjs </p>
+<p class="b"> bjs </p>
+<p class="x"> bjs </p>
+<div class="second">
+<p class="y"> bijesh </p>
+<p class="y"> bijesh </p>
+<p class="y"> bijesh </p>
+<p class="y"> bijesh </p>
+</div>
+</div>
+<p> my name is bjs. </p>
+<p> bijesh </p>
+</html>

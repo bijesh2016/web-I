@@ -1,0 +1,56 @@
+<html>
+<head>
+  <style>
+    .container {
+      width: 200px;
+      height: 100px;
+      border: 1px solid black;
+      overflow: hidden;
+    }
+.container1 {
+      width: 200px;
+      height: 100px;
+      border: 1px solid black;
+      overflow: scroll; 
+    }
+
+    .content {
+      width: 250px;
+      height: 150px;
+      background-color: lightgreen;
+    }
+ .box {
+      width: 100px;
+      height: 100px;
+      background-color: lightblue;
+      border: 1px solid blue;
+      margin: 10px;
+    }
+
+    .block {
+      display: block;
+    }
+
+    .inline {
+      display: inline;
+    }
+
+    .inline-block {
+      display: inline-block;
+    }
+  </style>
+<body>
+
+<div class="container">
+  <div class="content">This is overflow</div>
+</div><br>
+<div class="container1">
+  <div class="content">This is overflow.This is overflow.This is overflow.This is overflow.</div>
+</div>
+
+<div class="box block">Block</div>
+<div class="box inline">Inline</div>
+<div class="box inline-block">Inline Block</div>
+
+</body>
+</html>

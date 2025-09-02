@@ -1,0 +1,26 @@
+<html>
+<head>
+<title>Armstrong number</title>
+</head>
+<body>
+</body>
+</html>
+<script>
+var n=153;
+var rem=0;
+var sum=0;
+var temp=n;
+while(n>0)
+{
+rem=n%10;
+sum=sum+rem*rem*rem;
+n=parseInt(n/10);
+}
+if(temp==sum)
+{
+document.write("This is Armstrong number");
+}
+else
+{document.write("This is not Armstrong number");
+}
+</script>

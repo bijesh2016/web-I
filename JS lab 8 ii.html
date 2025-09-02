@@ -1,0 +1,19 @@
+<html>
+<head>
+ <title>JS</title>
+</head>
+<body>
+</body>
+</html>
+<script>
+ var num=1300 , temp,rev=0,remainder;
+ temp = num;
+ while(temp>0){
+ remainder = temp%10;
+ rev = rev*10 + remainder;
+ temp = parseInt(temp/10);}
+ if(rev ==num){
+ document.write(num + ' is a palindrome number');}
+ else{
+ document.write(num + ' is not a palindrome number');}
+</script>

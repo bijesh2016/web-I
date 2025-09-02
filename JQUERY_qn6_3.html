@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>perfectnumber</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+Number:<input type="number" id="num">
+<input type="button" value="ok" id="checkButton">
+<span id="N-B-res"></span>
+<script> 
+$(document).ready(function() {
+    $("#checkButton").click(function() {
+        var num = $("#num").val();
+        var temp = num;
+        var sum = 0;
+        for (var i = 1; i < num; i++) {
+            if (num % i == 0) {
+                sum = sum + i;
+            }
+        }
+        if (temp == sum) {
+            $("#N-B-res").html("the number is perfect");
+        } else {
+            $("#N-B-res").html("the number is not perfect");
+        }
+    });
+});
+</script>
+</body>
+</html>
